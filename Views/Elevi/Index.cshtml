@@ -1,0 +1,47 @@
+@model IEnumerable<EvidentaElevilor.Models.Elev>
+
+@{
+    ViewData["Title"] = "Evidența elevilor";
+}
+
+<h1 class="text-primary">Evidența elevilor</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-success">
+        Adaugă elev
+    </a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>@Html.DisplayNameFor(m => m.Nume)</th>
+            <th>@Html.DisplayNameFor(m => m.Prenume)</th>
+            <th>@Html.DisplayNameFor(m => m.DataNasterii)</th>
+            <th>@Html.DisplayNameFor(m => m.Email)</th>
+            <th>@Html.DisplayNameFor(m => m.Clasa)</th>
+            <th>@Html.DisplayNameFor(m => m.Telefon)</th>
+            <th>Acțiuni</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var elev in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(m => elev.Nume)</td>
+                <td>@Html.DisplayFor(m => elev.Prenume)</td>
+                <td>@Html.DisplayFor(m => elev.DataNasterii)</td>
+                <td>@Html.DisplayFor(m => elev.Email)</td>
+                <td>@Html.DisplayFor(m => elev.Clasa)</td>
+                <td>@Html.DisplayFor(m => elev.Telefon)</td>
+                <td>
+                    <a asp-action="Details"
+                       asp-route-id="@elev.Id"
+                       class="btn btn-primary">
+                        Detalii
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
