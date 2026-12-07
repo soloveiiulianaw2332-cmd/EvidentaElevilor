@@ -6,60 +6,7 @@
 
 <h1 class="text-primary">Detalii elev</h1>
 
-<div class="card shadow p-4">
-
-    <h3>@Model.Nume @Model.Prenume</h3>
-
-    <hr />
-
-    <dl class="row">
-
-        <dt class="col-sm-3">
-            @Html.DisplayNameFor(m => m.Nume)
-        </dt>
-        <dd class="col-sm-9">
-            @Html.DisplayFor(m => m.Nume)
-        </dd>
-
-        <dt class="col-sm-3">
-            @Html.DisplayNameFor(m => m.Prenume)
-        </dt>
-        <dd class="col-sm-9">
-            @Html.DisplayFor(m => m.Prenume)
-        </dd>
-
-        <dt class="col-sm-3">
-            @Html.DisplayNameFor(m => m.DataNasterii)
-        </dt>
-        <dd class="col-sm-9">
-            @Html.DisplayFor(m => m.DataNasterii)
-        </dd>
-
-        <dt class="col-sm-3">
-            @Html.DisplayNameFor(m => m.Email)
-        </dt>
-        <dd class="col-sm-9">
-            @Html.DisplayFor(m => m.Email)
-        </dd>
-
-        <dt class="col-sm-3">
-            @Html.DisplayNameFor(m => m.Clasa)
-        </dt>
-        <dd class="col-sm-9">
-            @Html.DisplayFor(m => m.Clasa)
-        </dd>
-
-        <dt class="col-sm-3">
-            @Html.DisplayNameFor(m => m.Telefon)
-        </dt>
-        <dd class="col-sm-9">
-            @Html.DisplayFor(m => m.Telefon)
-        </dd>
-
-    </dl>
-</div>
-
-<br />
+@Html.DisplayForModel("Elev")
 
 <a asp-action="Index" class="btn btn-secondary">
     Înapoi la lista elevilor
